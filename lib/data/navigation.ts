@@ -1,0 +1,30 @@
+export const navigation = {
+  aboutMenu: [
+    { label: "Our Approach", href: "/about", icon: "Target", desc: "Our hybrid verification methodology" },
+    { label: "Our Mission", href: "/about#mission", icon: "Flag", desc: "Why we exist" },
+    { label: "Our Values", href: "/about#values", icon: "Heart", desc: "The principles we uphold" },
+    { label: "Our History", href: "/about#history", icon: "BookOpen", desc: "Born from experience" },
+    { label: "Our Team", href: "/about/our-team", icon: "Users", desc: "Experts on 3 continents" },
+    { label: "Careers", href: "/about/careers", icon: "Briefcase", desc: "Join our global network" },
+  ],
+  servicesMenu: [
+    { label: "Business Verification Report", href: "/services/business-verification", icon: "FileSearch", desc: "Confirm legal existence and reliability" },
+    { label: "Pre-Transactional Due Diligence", href: "/services/due-diligence", icon: "ClipboardCheck", desc: "Deep investigation before contracts" },
+    { label: "Compliance Screening", href: "/services/compliance-screening", icon: "ShieldCheck", desc: "Sanctions, PEP, and adverse media checks" },
+    { label: "Document Authentication", href: "/services/document-authentication", icon: "FileText", desc: "Detect forgeries in official documents" },
+    { label: "ESG & Ethical Supply Chain", href: "/services/esg-supply-chain", icon: "Leaf", desc: "Audit ESG practices" },
+    { label: "Ongoing Monitoring", href: "/services/ongoing-monitoring", icon: "Bell", desc: "Continuous post-contract alerts" },
+    { label: "Anti-Fraud Training & Advisory", href: "/services/anti-fraud-training", icon: "GraduationCap", desc: "Train your team on due diligence" },
+    { label: "Investor & Investment Verification", href: "/services/investor-verification", icon: "TrendingUp", desc: "Verify investors and opportunities" },
+  ],
+  industriesMenu: [
+    { label: "Import-Export & International Trade", href: "/industries/import-export", icon: "Container", desc: "Cross-border trade verification" },
+    { label: "Mining & Natural Resources", href: "/industries/mining", icon: "Mountain", desc: "Resource sector due diligence" },
+    { label: "Agri-Food", href: "/industries/agri-food", icon: "Wheat", desc: "Agricultural supply chain integrity" },
+    { label: "Financial Services & Fintech", href: "/industries/financial-services", icon: "Landmark", desc: "Financial institution compliance" },
+    { label: "Real Estate & Construction", href: "/industries/real-estate", icon: "Building", desc: "Property transaction verification" },
+    { label: "Energy & Renewable Energy", href: "/industries/energy", icon: "Zap", desc: "Energy sector partner screening" },
+    { label: "Technology & Telecommunications", href: "/industries/technology", icon: "Cpu", desc: "Tech partner and vendor verification" },
+    { label: "Health & Pharmaceuticals", href: "/industries/health-pharma", icon: "Heart", desc: "Pharma supply chain compliance" },
+  ],
+};

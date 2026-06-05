@@ -1,0 +1,151 @@
+export interface Service {
+  slug: string;
+  title: string;
+  icon: string;
+  tagline: string;
+  description: string;
+  deliverables: string[];
+  pricing: string;
+  targetClients: string;
+}
+
+export const services: Service[] = [
+  {
+    slug: "business-verification",
+    title: "Business Verification Report",
+    icon: "FileSearch",
+    tagline: "Confirm a company's legal existence, activity, and reliability.",
+    description: "Our Business Verification Report provides a comprehensive assessment of any company's legal standing, operational status, and commercial reputation. We combine official registry checks with on-the-ground field investigation to deliver facts you can trust.",
+    deliverables: [
+      "Legal registration and corporate structure confirmation",
+      "Registered address and physical premises verification",
+      "Director and shareholder identity checks",
+      "Operational activity assessment",
+      "Reputation and reference checks",
+      "Risk rating: Low / Moderate / High",
+      "Clear recommendation summary",
+    ],
+    pricing: "From CAD $299",
+    targetClients: "Importers, exporters, SMEs entering new markets, procurement teams, and any business considering a new supplier or partner relationship.",
+  },
+  {
+    slug: "due-diligence",
+    title: "Pre-Transactional Due Diligence",
+    icon: "ClipboardCheck",
+    tagline: "Deep investigation before signing contracts or partnerships.",
+    description: "Before you commit to a major contract, joint venture, or distribution agreement, our Pre-Transactional Due Diligence service provides the depth of investigation that matches the stakes. We go beyond registry checks to assess financial health, litigation history, and strategic risk.",
+    deliverables: [
+      "Full corporate structure and beneficial ownership mapping",
+      "Financial health indicators and credit signals",
+      "Litigation and regulatory history",
+      "Key personnel background checks",
+      "Sector and market reputation assessment",
+      "Contractual risk flags and red-flag summary",
+      "Detailed risk rating with mitigation recommendations",
+    ],
+    pricing: "From CAD $799",
+    targetClients: "Companies signing high-value contracts, entering joint ventures, or establishing exclusive distribution agreements in unfamiliar markets.",
+  },
+  {
+    slug: "compliance-screening",
+    title: "Compliance Screening",
+    icon: "ShieldCheck",
+    tagline: "Sanctions, PEP, and adverse media checks in 24–48 hours.",
+    description: "Rapid compliance screening against international sanctions lists, politically exposed persons (PEP) databases, and adverse media sources. Essential for financial institutions, regulated industries, and any entity with AML/KYC obligations.",
+    deliverables: [
+      "OFAC, EU, UN, and DFATD sanctions list screening",
+      "PEP database check (domestic and international)",
+      "Adverse media and negative news monitoring",
+      "Watchlist and debarment screening",
+      "Compliance certificate for audit purposes",
+      "Delivered within 24–48 hours",
+    ],
+    pricing: "From CAD $149",
+    targetClients: "Banks, fintech companies, payment processors, law firms, regulated importers, and any business subject to AML or KYC compliance requirements.",
+  },
+  {
+    slug: "document-authentication",
+    title: "Document Authentication",
+    icon: "FileText",
+    tagline: "Detect forgeries in contracts, certificates, and export documents.",
+    description: "International business fraud frequently involves forged documents — fake certificates of incorporation, falsified export permits, altered invoices, and counterfeit trade licenses. Our document authentication service applies forensic analysis and source verification to protect you.",
+    deliverables: [
+      "Visual and metadata forensic analysis",
+      "Source verification with issuing authority",
+      "Cross-reference against known document standards",
+      "Chain of authenticity assessment",
+      "Authentication report with findings",
+      "Expert opinion on document validity",
+    ],
+    pricing: "From CAD $199 per document",
+    targetClients: "Companies receiving documents from international partners, legal professionals, trade finance providers, and due diligence teams.",
+  },
+  {
+    slug: "esg-supply-chain",
+    title: "ESG & Ethical Supply Chain",
+    icon: "Leaf",
+    tagline: "Audit environmental, social, and governance practices.",
+    description: "As regulatory frameworks (CSRD, Bill S-211) and investor expectations push ESG compliance onto supply chains, companies need verified data on their partners' practices. Our ESG audit service provides on-the-ground assessment, not just self-reported questionnaires.",
+    deliverables: [
+      "Environmental practices assessment",
+      "Labour practices and working conditions review",
+      "Governance and anti-corruption checks",
+      "Modern slavery and forced labour screening",
+      "Supplier code of conduct compliance check",
+      "ESG risk rating and improvement recommendations",
+    ],
+    pricing: "From CAD $599",
+    targetClients: "Publicly listed companies, multinationals with complex supply chains, companies subject to ESG reporting obligations, and impact investors.",
+  },
+  {
+    slug: "ongoing-monitoring",
+    title: "Ongoing Monitoring",
+    icon: "Bell",
+    tagline: "Continuous alerts on post-contract partner status changes.",
+    description: "A verification at contract signing is only a snapshot. Our Ongoing Monitoring service tracks your business partners continuously — alerting you to changes in legal status, sanctions exposure, adverse media, or ownership structure after you've signed.",
+    deliverables: [
+      "Monthly status monitoring reports",
+      "Real-time alerts on sanctions or watchlist additions",
+      "Change of ownership or directorship notifications",
+      "Adverse media monitoring",
+      "Annual comprehensive re-verification",
+      "Priority support for urgent alerts",
+    ],
+    pricing: "From CAD $99/month per entity",
+    targetClients: "Companies with ongoing supplier or distributor relationships, financial institutions managing counterparty risk, and organizations with regulatory monitoring obligations.",
+  },
+  {
+    slug: "anti-fraud-training",
+    title: "Anti-Fraud Training & Advisory",
+    icon: "GraduationCap",
+    tagline: "Train your team on international due diligence.",
+    description: "The best fraud prevention is an informed team. Our training programs equip procurement, finance, and operations teams with the knowledge to identify red flags, apply proper due diligence, and build institutional resilience against international business fraud.",
+    deliverables: [
+      "Half-day or full-day training workshops",
+      "International business fraud patterns and case studies",
+      "Due diligence checklist toolkit",
+      "Document verification basics",
+      "Red flag identification framework",
+      "Post-training resource package and certification",
+    ],
+    pricing: "From CAD $1,499 per session",
+    targetClients: "Procurement teams, trade finance departments, SME management teams, government trade agencies, and business associations.",
+  },
+  {
+    slug: "investor-verification",
+    title: "Investor & Investment Verification",
+    icon: "TrendingUp",
+    tagline: "Verify investors and investment opportunities before you commit.",
+    description: "Whether you're a startup receiving investment or a fund deploying capital, the identity and legitimacy of counterparties matters. Our investor verification service confirms the provenance, legal standing, and true identity behind investment offers and investment vehicles.",
+    deliverables: [
+      "Investor identity and beneficial ownership verification",
+      "Fund registration and regulatory standing check",
+      "Source of funds assessment",
+      "Investment vehicle legal structure review",
+      "PEP and sanctions screening of all principals",
+      "Risk rating and recommendation summary",
+    ],
+    pricing: "From CAD $499",
+    targetClients: "Startups receiving investment, fund managers, accelerators, government grant programs, and any entity accepting significant capital from external sources.",
+  },
+];
